@@ -58,7 +58,9 @@
       if (Number.isFinite(product.price)) {
         const price = document.createElement('p');
         price.className = 'price';
-        price.textContent = 'US
+        price.textContent = 'US$' + product.price.toFixed(2);
+        card.append(price);
+      }
       if (typeof product.description === 'string' && product.description.trim()) {
         const description = document.createElement('p');
         description.textContent = product.description;
@@ -87,29 +89,6 @@
         }
         card.append(details);
       }
-      return card;
-    });
-    catalog.replaceChildren(...cards);
-    status.textContent = cards.length ? '' : 'No pieces are listed yet.';
-  }
-
-  loadCatalog().catch(() => {
-    status.textContent = 'The catalog is temporarily unavailable. Please contact us on Instagram.';
-  });
-</script>
-</body></html>
- + product.price.toFixed(2);
-        card.append(price);
-      }
-      if (typeof product.description === 'string' && product.description.trim()) {
-        const description = document.createElement('p');
-        description.textContent = product.description;
-        card.append(description);
-      }
-      card.append(document.querySelector('#inquire').cloneNode(true));
-      const link = card.querySelector('a');
-      link.removeAttribute('id');
-      link.setAttribute('aria-label', 'Inquire about ' + product.name + ' on Instagram');
       return card;
     });
     catalog.replaceChildren(...cards);
