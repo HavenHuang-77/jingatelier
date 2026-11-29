@@ -1,1 +1,249 @@
-[]
+[
+  {
+    "name": "Clay Pebble Mini Vase",
+    "price": 19.9,
+    "description": "Height: 27 mm. Diameter: 28 mm. Flowers not included.",
+    "photos": [
+      {
+        "src": "assets/shop/20875.jpg",
+        "caption": "Clay Pebble Mini Vase"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Spring Jade Mini Vase",
+    "price": 19.9,
+    "description": "Height: 13 mm. Width: 12 mm.",
+    "photos": [
+      {
+        "src": "assets/shop/20876.jpg",
+        "caption": "Spring Jade Mini Vase"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Cobalt Pour Mini Pitcher",
+    "price": 19.9,
+    "description": "Height: 27 mm. Width: 20 mm.",
+    "photos": [
+      {
+        "src": "assets/shop/20877.jpg",
+        "caption": "Cobalt Pour Mini Pitcher"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Olive Garden Mini Watering Can",
+    "price": 19.9,
+    "description": "Height: 27 mm. Diameter: 22 mm. Flowers not included.",
+    "photos": [
+      {
+        "src": "assets/shop/20878.jpg",
+        "caption": "Olive Garden Mini Watering Can"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Rust Ember Mini Vase",
+    "price": 19.9,
+    "description": "Height: 32 mm. Diameter: 22 mm. Flowers not included.",
+    "photos": [
+      {
+        "src": "assets/shop/20879.jpg",
+        "caption": "Rust Ember Mini Vase"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Rosebud Mini Pitcher",
+    "price": 19.9,
+    "description": "Height: 32 mm. Diameter: 19 mm. Flowers not included.",
+    "photos": [
+      {
+        "src": "assets/shop/20880.jpg",
+        "caption": "Rosebud Mini Pitcher"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Scarlet Drop Mini Vase",
+    "price": 19.9,
+    "description": "Approx. 25 mm high × 27 mm wide. Photo credit: Jingdezhen Hengzhi Ceramic Factory (sole proprietorship), shop3qb4v02411381.1688.com.",
+    "photos": [
+      {
+        "src": "assets/shop/20881.jpg",
+        "caption": "Scarlet Drop Mini Vase"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Amber Dusk Mini Jug",
+    "price": 19.9,
+    "description": "Approx. 28 mm high × 19 mm wide.",
+    "photos": [
+      {
+        "src": "assets/shop/20882.jpg",
+        "caption": "Amber Dusk Mini Jug"
+      },
+      {
+        "src": "assets/shop/20883.jpg",
+        "caption": "Styling reference: miniature ceramics displayed together."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Little Gift Giver Spinner",
+    "price": 19.9,
+    "description": "Approx. 5 × 5 × 7 cm (length × width × height). Resin figure on a ceramic base. Rotates 360°. For any quality issues, please contact customer service.",
+    "photos": [
+      {
+        "src": "assets/shop/20884.jpg",
+        "caption": "Little Gift Giver Spinner"
+      },
+      {
+        "src": "assets/shop/20886.jpg",
+        "caption": "Collection reference: other spinner designs shown for styling."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Strawberry Meadow Spinner",
+    "price": 19.9,
+    "description": "Approx. 5 × 5 × 7 cm (length × width × height). Resin figure on a ceramic base. Rotates 360°. For any quality issues, please contact customer service.",
+    "photos": [
+      {
+        "src": "assets/shop/20885.jpg",
+        "caption": "Strawberry Meadow Spinner"
+      },
+      {
+        "src": "assets/shop/20886.jpg",
+        "caption": "Collection reference: other spinner designs shown for styling."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Sunny Aviator Spinner",
+    "price": 19.9,
+    "description": "Approx. 5 × 5 × 7 cm (length × width × height). Resin figure on a ceramic base. Rotates 360°. For any quality issues, please contact customer service.",
+    "photos": [
+      {
+        "src": "assets/shop/20889.jpg",
+        "caption": "Sunny Aviator Spinner"
+      },
+      {
+        "src": "assets/shop/20886.jpg",
+        "caption": "Collection reference: other spinner designs shown for styling."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Mint Star Globe Spinner",
+    "price": 19.9,
+    "description": "Approx. 5 × 5 × 7 cm (length × width × height). Resin figure on a ceramic base. Rotates 360°. For any quality issues, please contact customer service.",
+    "photos": [
+      {
+        "src": "assets/shop/20890.jpg",
+        "caption": "Mint Star Globe Spinner"
+      },
+      {
+        "src": "assets/shop/20886.jpg",
+        "caption": "Collection reference: other spinner designs shown for styling."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  },
+  {
+    "name": "Little Winter Artist Spinner",
+    "price": 19.9,
+    "description": "Approx. 5 × 5 × 7 cm (length × width × height). Resin figure on a ceramic base. Rotates 360°. For any quality issues, please contact customer service.",
+    "photos": [
+      {
+        "src": "assets/shop/20891.jpg",
+        "caption": "Little Winter Artist Spinner"
+      },
+      {
+        "src": "assets/shop/20886.jpg",
+        "caption": "Collection reference: other spinner designs shown for styling."
+      },
+      {
+        "src": "assets/shop/20888.jpg",
+        "caption": "A 3M 9448A adhesive pad is included with each item. Suitable for bonding automotive interior components such as sound insulation foam and trim panels. Flexible EVA foam with double-sided adhesive leaves no adhesive residue, according to the supplied product information."
+      }
+    ]
+  }
+]

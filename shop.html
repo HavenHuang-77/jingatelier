@@ -3,10 +3,15 @@
 .links{flex-wrap:wrap;gap:16px}
 .catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:24px;padding-bottom:56px}
 .catalog article{border-top:1px solid var(--line);padding-top:18px}
-.catalog img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.catalog img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
 .catalog h2{font:26px var(--serif)}
 .inquire{display:inline-block;padding:9px 14px;border:1px solid var(--blue);color:var(--blue)}
 .inquire:hover,.inquire:focus-visible{background:var(--blue);color:white}
+.price{font-weight:600;color:var(--blue)}
+.product-photos{margin-top:16px}
+.product-photos summary{cursor:pointer;color:var(--blue)}
+.product-photos figure{margin:16px 0 0}
+.product-photos figcaption{margin-top:7px;color:var(--muted);font-size:13px}
 </style></head>
 <body>
 <div class="topline">Chinese Ceramics · Jingdezhen</div>
@@ -20,7 +25,7 @@
 <main class="wrap">
   <section class="intro">
     <h1>Shop</h1>
-    <p>Message us on Instagram for pricing and availability.</p>
+    <p>Message us on Instagram to order or confirm availability.</p>
     <a class="inquire" id="inquire" href="https://www.instagram.com/jingzuoatelier/">Inquire on Instagram ↗</a>
   </section>
   <p id="status" role="status"></p>
@@ -34,13 +39,15 @@
   async function loadCatalog() {
     const response = await fetch('./products.json');
     if (!response.ok) throw new Error('Catalog unavailable');
-    // Each entry needs a name. Description and a relative image path are optional.
+    // An entry can include a USD price, description, and an ordered list of photos.
     const products = await response.json();
     const cards = products.filter(product => typeof product?.name === 'string' && product.name.trim()).map(product => {
       const card = document.createElement('article');
-      if (typeof product.image === 'string' && product.image.trim()) {
+      const photos = Array.isArray(product.photos) ? product.photos : [];
+      const cover = photos[0]?.src || product.image;
+      if (typeof cover === 'string' && cover.trim()) {
         const image = document.createElement('img');
-        image.src = product.image;
+        image.src = cover;
         image.alt = product.name;
         image.loading = 'lazy';
         card.append(image);
@@ -48,6 +55,52 @@
       const name = document.createElement('h2');
       name.textContent = product.name;
       card.append(name);
+      if (Number.isFinite(product.price)) {
+        const price = document.createElement('p');
+        price.className = 'price';
+        price.textContent = 'US
+      if (typeof product.description === 'string' && product.description.trim()) {
+        const description = document.createElement('p');
+        description.textContent = product.description;
+        card.append(description);
+      }
+      card.append(document.querySelector('#inquire').cloneNode(true));
+      const link = card.querySelector('a');
+      link.removeAttribute('id');
+      link.setAttribute('aria-label', 'Inquire about ' + product.name + ' on Instagram');
+      if (photos.length > 1) {
+        const details = document.createElement('details');
+        details.className = 'product-photos';
+        const summary = document.createElement('summary');
+        summary.textContent = 'More photos & included adhesive pad';
+        details.append(summary);
+        for (const photo of photos.slice(1)) {
+          const figure = document.createElement('figure');
+          const image = document.createElement('img');
+          image.src = photo.src;
+          image.alt = photo.caption;
+          image.loading = 'lazy';
+          const caption = document.createElement('figcaption');
+          caption.textContent = photo.caption;
+          figure.append(image, caption);
+          details.append(figure);
+        }
+        card.append(details);
+      }
+      return card;
+    });
+    catalog.replaceChildren(...cards);
+    status.textContent = cards.length ? '' : 'No pieces are listed yet.';
+  }
+
+  loadCatalog().catch(() => {
+    status.textContent = 'The catalog is temporarily unavailable. Please contact us on Instagram.';
+  });
+</script>
+</body></html>
+ + product.price.toFixed(2);
+        card.append(price);
+      }
       if (typeof product.description === 'string' && product.description.trim()) {
         const description = document.createElement('p');
         description.textContent = product.description;
